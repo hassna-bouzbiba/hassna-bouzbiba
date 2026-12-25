@@ -73,3 +73,23 @@ A web scraping and API integration project.
 ### ✨ Learning, building, and growing every day ✨
 
 </div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=hassna-bouzbiba&show_icons=true&theme=rose&title_color=C77D98&icon_color=D8A0B5&text_color=777777&bg_color=FFF7FA&border_color=E8C8D5&hide_border=false" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassna-bouzbiba&layout=compact&theme=rose&title_color=C77D98&text_color=777777&bg_color=FFF7FA&border_color=E8C8D5" width="42%" />
+
+</div>
+
+---
+
+<div align="center">
+
+🌸 *Building my future, one project at a time.*
+
+</div>
